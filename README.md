@@ -1,1 +1,1 @@
-<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExam42emJ3ZDAweHluNnRjODN3a2d0cTdyNTRwc2x3cXZleXl4Yzd4eiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xtKXTi0FbbHRtbVlR6/giphy.gif" width="160" alt="Good morning dog GIF">
+<img src="https://media.giphy.com/media/xtKXTi0FbbHRtbVlR6/200w.gif" width="160" alt="Good morning dog GIF">
